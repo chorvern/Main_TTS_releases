@@ -1,0 +1,67 @@
+{
+  "schema_version": 2,
+  "app_id": "cv_tools_tts",
+  "updated_at": "2026-12-08T06:57:41Z",
+  "licenses": {
+    "0fbf6003302333fe6df8366d48c9a9b47c8dec57271d7f3a6c73f2593dd9b6b7": {
+      "key_hint": "CVTTS-****-****-****-XSHD",
+      "customer": "Frian",
+      "plan": "Pro",
+      "status": "active",
+      "created_at": "2026-12-08T04:54:04Z",
+      "expires_at": "2027-01-07T04:54:04Z",
+      "hwid_hash": "",
+      "max_devices": 10,
+      "active_devices": [],
+      "note": "Test",
+      "sig": "YLHM/qqaaObv3hV8xC+aE8zYykygpaEDotSTxvX/BfaveM3AvnlCrbI4rGfiMaYllX/nyLM6PVWDSrZIvIi9CA=="
+    },
+    "184dbd99344b2bdd9a144dad7068be171d504655a3e969392bd7577e0e11a332": {
+      "key_hint": "CVTTS-****-****-****-4B32",
+      "customer": "Bong Thnom",
+      "plan": "VIP",
+      "status": "active",
+      "created_at": "2026-12-08T04:41:24Z",
+      "expires_at": "",
+      "hwid_hash": "",
+      "max_devices": 5,
+      "active_devices": [
+        "ddce95764fae87adb82014b5376b8778c1c7ba05c7649d4134a4857ae87b3539"
+      ],
+      "note": "VIP",
+      "sig": "xZ090MF3XtFsnuhNZlrEKy6HRul/kgcNTqcGPt+3AJvuIvvuiWEyEpBo98z502Of2rF59YBnH2CRBCJjF5+RDQ=="
+    },
+    "f6aa2e728e4c0562424e090c5b8bb2cb412329623a816695007afa4fb91f31d5": {
+      "key_hint": "CVTTS-****-****-****-WFCR",
+      "customer": "Admin",
+      "plan": "VIP",
+      "status": "active",
+      "created_at": "2026-12-07T14:58:23Z",
+      "expires_at": "",
+      "hwid_hash": "",
+      "max_devices": 2,
+      "active_devices": [
+        "81cca48b918a4974609df7345099b9e4131c82ce54cf51898a934a77d5402100",
+        "b93a41a43d69febce134ef41a1503bae0cecdd9563ffc586df9148aabffacd2a"
+      ],
+      "note": "Admin Test",
+      "sig": "uLA45dcWZY6uKwQelE2W2pjNN0VN8xZP0zhQtFhnpHsvs7cBx7CzcdIkpkIzCCVWa1RXiDiRkuWA9sZZyUlOBA=="
+    },
+    "1c916beb816651faad44331d1894e8e4199135b4db7c15fb7f9c20fd1f062983": {
+      "key_hint": "CVTTS-****-****-****-9FEA",
+      "customer": "Test",
+      "plan": "Pro",
+      "status": "active",
+      "created_at": "2026-12-07T14:22:59Z",
+      "expires_at": "2026-12-08T14:22:59Z",
+      "hwid_hash": "",
+      "max_devices": 1,
+      "active_devices": [
+        "81cca48b918a4974609df7345099b9e4131c82ce54cf51898a934a77d5402100"
+      ],
+      "note": "Admin Test",
+      "sig": "3FHB+bVFDsYJ2F5J2XA9bXbGec59LKB12Rz4kRK+KlQNUKaORIuD7yBAIxRIB+VjgKGGxrX/CYlnDt7J9EOoAA=="
+    }
+  },
+  "blocked_devices": {}
+}
