@@ -33,23 +33,6 @@
       "note": "VIP",
       "sig": "eE4CAttSDObfbifD/yOEAPXq/CcUCh22GJxzwvW+K7kWXsZ2a/9TSQVqUk1t0HELWBFYv0L5svvru9ef1QWoBA=="
     },
-    "f6aa2e728e4c0562424e090c5b8bb2cb412329623a816695007afa4fb91f31d5": {
-      "key_hint": "CVTTS-****-****-****-WFCR",
-      "customer": "Admin",
-      "plan": "VIP",
-      "status": "active",
-      "created_at": "2026-12-07T14:58:23Z",
-      "expires_at": "",
-      "duration_days": 0,
-      "hwid_hash": "",
-      "max_devices": 2,
-      "active_devices": [
-        "81cca48b918a4974609df7345099b9e4131c82ce54cf51898a934a77d5402100",
-        "b93a41a43d69febce134ef41a1503bae0cecdd9563ffc586df9148aabffacd2a"
-      ],
-      "note": "Admin Test",
-      "sig": "WP0ekuyca5xIHhx2nbJnQ5FD8TgLMCWARuW12pz6p8ObX/gfho4BeiWlUAS7MgyZqP6ZxlCudjleN25tByzNAA=="
-    }
   },
   "blocked_devices": {}
 }
