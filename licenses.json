@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "app_id": "cv_tools_tts",
-  "updated_at": "2026-12-10T03:25:28Z",
+  "updated_at": "2026-12-11T03:37:37Z",
   "licenses": {
     "0fbf6003302333fe6df8366d48c9a9b47c8dec57271d7f3a6c73f2593dd9b6b7": {
       "key_hint": "CVTTS-****-****-****-XSHD",
@@ -37,7 +37,7 @@
       "key_hint": "CVTTS-****-****-****-WFCR",
       "customer": "Admin",
       "plan": "VIP",
-      "status": "revoked",
+      "status": "active",
       "created_at": "2026-12-07T14:58:23Z",
       "expires_at": "",
       "duration_days": 0,
@@ -48,7 +48,7 @@
         "b93a41a43d69febce134ef41a1503bae0cecdd9563ffc586df9148aabffacd2a"
       ],
       "note": "Admin Test",
-      "sig": "FN5M+3344XwBCvWyLAJ8yi4vz2hX8ihyEQmMrkjuaT3xw4EgwA8GsEC+jf0Gf6uIj3xsaWh72qk63ttrevQFBQ=="
+      "sig": "WP0ekuyca5xIHhx2nbJnQ5FD8TgLMCWARuW12pz6p8ObX/gfho4BeiWlUAS7MgyZqP6ZxlCudjleN25tByzNAA=="
     }
   },
   "blocked_devices": {}
