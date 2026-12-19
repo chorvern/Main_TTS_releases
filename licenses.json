@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "app_id": "cv_tools_tts",
-  "updated_at": "2026-12-19T14:04:37Z",
+  "updated_at": "2026-12-19T14:06:16Z",
   "licenses": {
     "0fbf6003302333fe6df8366d48c9a9b47c8dec57271d7f3a6c73f2593dd9b6b7": {
       "key_hint": "CVTTS-****-****-****-XSHD",
@@ -54,17 +54,17 @@
       "key_hint": "CVTS-****-****-****-SGWH",
       "customer": "THE-0106 (t.lythaivong)",
       "plan": "Trial",
-      "status": "active",
+      "status": "revoked",
       "created_at": "2026-12-19T14:04:37Z",
       "expires_at": "2026-12-26T14:04:37Z",
+      "duration_days": 7,
       "hwid_hash": "54c44d72106951a7ee6e67ce573239ce7a684d6df04c2d475f09b77298997d7c",
       "max_devices": 1,
       "active_devices": [
         "54c44d72106951a7ee6e67ce573239ce7a684d6df04c2d475f09b77298997d7c"
       ],
-      "duration_days": 7,
       "note": "Auto-issued 7-day Trial",
-      "sig": "IlXc6KPuGCJIMugRu51LgA88ZNAdZkkYLcW9IAqJqshw4Z/i3RpifjqqQvGghA0W+MTBCGrdhJc9BjSWcQEECw=="
+      "sig": "c4mzV9lb7UZstJIvSa5qVvNFmHqIe3Lke73zsEfiBpM+rWxfdZWhuvmBcAw3YJmrjgsp238vlB5WEzpOrL0DBA=="
     }
   },
   "blocked_devices": {}
